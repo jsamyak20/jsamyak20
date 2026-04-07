@@ -26,19 +26,33 @@
 
 ---
 
-## 💼 Featured Projects
+## 💼 Projects
 
-<p align="center">
+### 🔹 Student Management System (SMS Pro)
 
-<a href="https://github.com/jsamyak20/Student-Management-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=jsamyak20&repo=Student-Management-System&theme=tokyonight" />
-</a>
+**Tech:** Python, Flask, SQLite, JavaScript
 
-<a href="https://github.com/jsamyak20/Smart-attendance-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=jsamyak20&repo=Smart-attendance-system&theme=tokyonight" />
-</a>
+* Built a full-stack student management system with secure authentication using Flask-Login
+* Developed complete CRUD functionality to manage student records efficiently
+* Designed a real-time dashboard showing key metrics (total students, average marks, course count)
+* Implemented dynamic search and filtering for quick data retrieval
+* Enabled CSV export feature for structured data extraction
+* Created a modern glassmorphic UI with responsive design and smooth animations
 
-</p>
+🔗 GitHub: https://github.com/jsamyak20/Student-Management-System
+
+---
+
+### 🔹 Smart Attendance System
+
+**Tech:** HTML, CSS, JavaScript
+
+* Developed a web-based attendance system for digital record management
+* Implemented user authentication and attendance marking (present/absent)
+* Used localStorage for date-wise data tracking
+* Designed a responsive and user-friendly interface
+
+🔗 GitHub: https://github.com/jsamyak20/Smart-attendance-system
 
 ---
 
@@ -118,4 +132,4 @@
 
 ---
 
-<h3 align="center">🔥 "Code. Learn. Build. Repeat." 🔥</h3>
+<h3 align="center">🔥 Code. Learn. Build. Repeat. 🔥</h3>
