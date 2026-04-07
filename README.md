@@ -8,13 +8,24 @@
 
 ## 🚀 About Me
 
-<img align="right" alt="coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<table>
+<tr>
+<td width="60%">
 
-* 🎓 B.Sc Computer Science Student
-* 💡 Passionate about Software Development & Machine Learning
-* 🔭 Currently working on real-world projects
-* 🌱 Learning Full Stack Development & AI
-* 🚀 Goal: Become a top Software Developer
+🎓 B.Sc Computer Science Student
+💡 Passionate about Software Development & Machine Learning
+🔭 Currently working on real-world projects
+🌱 Learning Full Stack Development & AI
+🚀 Goal: Become a top Software Developer
+
+</td>
+
+<td width="40%">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" />
+</td>
+
+</tr>
+</table>
 
 ---
 
