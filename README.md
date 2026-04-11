@@ -39,6 +39,20 @@
 
 ## 💼 Projects
 
+### 🍱 PNP Cloud Kitchen (Premium Tiffin Management)
+
+**Tech:** Node.js, Express.js, SQLite3, JavaScript, WhatsApp API
+
+*   **Complete Cloud Kitchen Solution:** Developed a full-stack platform for professional homestyle tiffin management.
+*   **Customer Website:** High-end interface with 8K food photography and interactive service plans.
+*   **Owner CRM Panel:** PIN-protected dashboard for managing customers, real-time balances, and tiffin tracking (Morning/Night).
+*   **Automated Billing:** Integrated WhatsApp API for generating and sending professional billing reports automatically.
+*   **Interactive Feedback:** Developed a smart feedback system with star ratings and mood indicators.
+
+🔗 GitHub: https://github.com/jsamyak20/pnp-cloud-kitchen
+
+---
+
 ### 🔹 Student Management System (SMS Pro)
 
 **Tech:** Python, Flask, SQLite, JavaScript
