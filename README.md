@@ -42,7 +42,7 @@
 ### 🍱 PNP Cloud Kitchen (Premium Tiffin Management)
 
 <p align="center">
-  <img src="assets/pnp-cloud-kitchen.png" width="450" alt="PNP Cloud Kitchen Showcase"/>
+  <img src="assets/pnp-cloud-kitchen.png" width="350" alt="PNP Cloud Kitchen Showcase"/>
 </p>
 
 **Tech:** Node.js, Express.js, SQLite3, JavaScript, WhatsApp API
@@ -61,7 +61,7 @@
 ### 🔹 EduTrack Pro (Academic Attendance System)
 
 <p align="center">
-  <img src="assets/smart-attendance.png" width="450" alt="EduTrack Pro Showcase"/>
+  <img src="assets/smart-attendance.png" width="350" alt="EduTrack Pro Showcase"/>
 </p>
 
 **Tech:** HTML, CSS, JavaScript, LocalStorage
