@@ -41,6 +41,10 @@
 
 ### 🍱 PNP Cloud Kitchen (Premium Tiffin Management)
 
+<p align="center">
+  <img src="assets/pnp-cloud-kitchen.png" width="100%" alt="PNP Cloud Kitchen Showcase"/>
+</p>
+
 **Tech:** Node.js, Express.js, SQLite3, JavaScript, WhatsApp API
 
 *   **Complete Cloud Kitchen Solution:** Developed a full-stack platform for professional homestyle tiffin management.
@@ -54,9 +58,13 @@
 
 ---
 
-### 🔹 Smart Attendance System
+### 🔹 EduTrack Pro (Academic Attendance System)
 
-**Tech:** HTML, CSS, JavaScript
+<p align="center">
+  <img src="assets/smart-attendance.png" width="100%" alt="EduTrack Pro Showcase"/>
+</p>
+
+**Tech:** HTML, CSS, JavaScript, LocalStorage
 
 * Developed a web-based attendance system for digital record management
 * Implemented user authentication and attendance marking (present/absent)
