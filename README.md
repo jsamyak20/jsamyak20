@@ -51,20 +51,6 @@
 
 🔗 GitHub: https://github.com/jsamyak20/pnp-cloud-kitchen
 
----
-
-### 🔹 Student Management System (SMS Pro)
-
-**Tech:** Python, Flask, SQLite, JavaScript
-
-* Built a full-stack student management system with secure authentication using Flask-Login
-* Developed complete CRUD functionality to manage student records efficiently
-* Designed a real-time dashboard showing key metrics (total students, average marks, course count)
-* Implemented dynamic search and filtering for quick data retrieval
-* Enabled CSV export feature for structured data extraction
-* Created a modern glassmorphic UI with responsive design and smooth animations
-
-🔗 GitHub: https://github.com/jsamyak20/Student-Management-System
 
 ---
 
